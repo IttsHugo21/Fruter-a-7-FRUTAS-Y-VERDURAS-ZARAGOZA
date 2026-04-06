@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Frutas y Verduras Zaragoza | Calidad en el Mercado Almozara</title>
+    <title>Frutas y Verduras Zaragoza | Mercado Almozara</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
         
         body {
-            font-family: 'Poppins', sans-serif;
+            font-family: 'Inter', sans-serif;
             scroll-behavior: smooth;
         }
 
@@ -21,7 +21,7 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background: rgba(0,0,0,0.8);
+            background: rgba(0,0,0,0.9);
             z-index: 1000;
             overflow-y: auto;
             padding: 20px;
@@ -31,185 +31,128 @@
             display: block;
         }
 
-        .category-card:hover img {
-            transform: scale(1.05);
-        }
-
-        /* Estilos del Mapa Optimizados para Legibilidad Total */
-        .map-card {
-            border-radius: 1.5rem;
-            overflow: hidden;
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
-            border: 2px solid #e5e7eb;
-            background: #ffffff;
+        /* Maximizar legibilidad del contenedor del mapa */
+        .map-container {
+            border: 8px solid #ffffff;
+            border-radius: 1rem;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+            height: 500px;
+            width: 100%;
+            background: #e5e7eb;
         }
 
         iframe {
-            display: block;
             width: 100%;
-            /* Eliminamos filtros para que los nombres de las calles se lean perfectamente */
+            height: 100%;
+            border-radius: 0.5rem;
+        }
+
+        .text-giant {
+            font-size: 1.5rem;
+            line-height: 1.2;
+            color: #111827;
         }
     </style>
 </head>
-<body class="bg-gray-50 text-gray-800">
+<body class="bg-gray-100 text-gray-900">
 
-    <!-- Header / Nav -->
-    <header class="sticky top-0 z-50 bg-white shadow-sm">
-        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+    <!-- Navegación -->
+    <header class="bg-white border-b-2 border-green-600 sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
             <div class="flex items-center space-x-2">
-                <i class="fas fa-leaf text-green-600 text-2xl"></i>
-                <span class="text-xl font-bold tracking-tight text-green-800 uppercase">Frutas y Verduras Zaragoza</span>
+                <i class="fas fa-leaf text-green-600 text-3xl"></i>
+                <span class="text-2xl font-black tracking-tighter uppercase">Frutas Zaragoza</span>
             </div>
-            
-            <div class="hidden md:flex space-x-8 font-medium">
-                <a href="#inicio" class="hover:text-green-600 transition">Inicio</a>
-                <a href="#productos" class="hover:text-green-600 transition">Productos</a>
-                <a href="#contacto" class="hover:text-green-600 transition">Contacto</a>
+            <div class="hidden md:flex space-x-6 font-bold">
+                <a href="#inicio" class="hover:text-green-600">INICIO</a>
+                <a href="#productos" class="hover:text-green-600">PRODUCTOS</a>
+                <a href="#contacto" class="text-green-600 underline">UBICACIÓN</a>
             </div>
-
-            <a href="tel:608656917" class="bg-green-600 text-white px-5 py-2 rounded-full hover:bg-green-700 transition flex items-center space-x-2 shadow-md">
-                <i class="fas fa-phone-alt"></i>
-                <span>608 656 917</span>
+            <a href="tel:608656917" class="bg-green-600 text-white px-6 py-2 rounded font-black shadow-lg">
+                608 656 917
             </a>
         </nav>
     </header>
 
-    <!-- Hero Section -->
-    <section id="inicio" class="relative h-[60vh] flex items-center justify-center text-white overflow-hidden">
-        <div class="absolute inset-0 z-0">
-            <img src="https://images.unsplash.com/photo-1610348725531-843dff563e2c?auto=format&fit=crop&q=80&w=2000" alt="Frutas frescas" class="w-full h-full object-cover brightness-50">
+    <!-- Hero Simple y Legible -->
+    <section id="inicio" class="bg-green-900 text-white py-20 text-center relative overflow-hidden">
+        <div class="absolute inset-0 opacity-20">
+            <img src="https://images.unsplash.com/photo-1610348725531-843dff563e2c?auto=format&fit=crop&q=80&w=2000" class="w-full h-full object-cover" alt="Fondo de verduras">
         </div>
-        <div class="relative z-10 text-center px-6">
-            <h1 class="text-4xl md:text-5xl font-bold mb-4 text-white">Lo mejor de la huerta en Zaragoza</h1>
-            <p class="text-lg mb-8 max-w-2xl mx-auto opacity-90">Calidad, frescura y trato cercano en el Mercado Almozara Puerta de Sancho.</p>
-            <div class="flex flex-wrap justify-center gap-4">
-                <a href="#productos" class="bg-green-600 text-white px-8 py-3 rounded-lg font-bold hover:bg-green-700 transition shadow-lg">Nuestros Productos</a>
-                <a href="#contacto" class="bg-white text-green-800 px-8 py-3 rounded-lg font-bold hover:bg-gray-100 transition">Dónde estamos</a>
-            </div>
+        <div class="relative z-10 container mx-auto px-4">
+            <h1 class="text-5xl md:text-7xl font-black mb-4 uppercase">Calidad Máxima</h1>
+            <p class="text-xl md:text-2xl font-bold text-green-200">Mercado Almozara · Puesto 2 · Zaragoza</p>
         </div>
     </section>
 
-    <!-- Stats -->
-    <section class="bg-white py-12 border-b">
-        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
-            <div class="flex flex-col items-center">
-                <div class="bg-green-50 p-4 rounded-full mb-4">
-                    <i class="fas fa-shopping-basket text-green-600 text-2xl"></i>
+    <!-- PRODUCTOS -->
+    <section id="productos" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-black text-center mb-12 uppercase border-b-4 border-green-500 inline-block">Nuestros Productos</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="border-2 border-gray-100 p-4 rounded-xl text-center shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&q=80&w=300" class="w-full h-40 object-cover rounded mb-4" alt="Frutas">
+                    <h3 class="font-black text-xl">FRUTAS</h3>
                 </div>
-                <h3 class="font-bold text-gray-800">Mercado Almozara</h3>
-                <p class="text-gray-500 text-sm">Puesto número 2</p>
-            </div>
-            <div class="flex flex-col items-center">
-                <div class="bg-green-50 p-4 rounded-full mb-4">
-                    <i class="fas fa-truck text-green-600 text-2xl"></i>
+                <div class="border-2 border-gray-100 p-4 rounded-xl text-center shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&q=80&w=300" class="w-full h-40 object-cover rounded mb-4" alt="Verduras">
+                    <h3 class="font-black text-xl">VERDURAS</h3>
                 </div>
-                <h3 class="font-bold text-gray-800">Reparto a Domicilio</h3>
-                <p class="text-gray-500 text-sm">Directo a tu cocina</p>
-            </div>
-            <div class="flex flex-col items-center">
-                <div class="bg-green-50 p-4 rounded-full mb-4">
-                    <i class="fas fa-certificate text-green-600 text-2xl"></i>
+                <div class="border-2 border-gray-100 p-4 rounded-xl text-center shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1550989460-0adf9ea622e2?auto=format&fit=crop&q=80&w=300" class="w-full h-40 object-cover rounded mb-4" alt="Exóticos">
+                    <h3 class="font-black text-xl">EXÓTICOS</h3>
                 </div>
-                <h3 class="font-bold text-gray-800">Producto Local</h3>
-                <p class="text-gray-500 text-sm">Garantía de sabor</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Productos -->
-    <section id="productos" class="py-20 bg-gray-50">
-        <div class="container mx-auto px-6 text-center mb-12">
-            <h2 class="text-3xl font-bold text-green-800 uppercase tracking-wide">Nuestra Selección</h2>
-            <div class="h-1 w-16 bg-green-500 mx-auto mt-4"></div>
-        </div>
-        <div class="container mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            <div class="category-card bg-white rounded-xl shadow hover:shadow-lg transition-all overflow-hidden border border-gray-100">
-                <img src="https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&q=80&w=600" alt="Frutas" class="w-full h-48 object-cover">
-                <div class="p-5">
-                    <h3 class="font-bold text-lg text-gray-800">Fruta de Temporada</h3>
-                    <p class="text-gray-500 text-sm mt-2 text-left">Sabor auténtico y frescura garantizada cada día.</p>
-                </div>
-            </div>
-            <div class="category-card bg-white rounded-xl shadow hover:shadow-lg transition-all overflow-hidden border border-gray-100">
-                <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&q=80&w=600" alt="Verduras" class="w-full h-48 object-cover">
-                <div class="p-5">
-                    <h3 class="font-bold text-lg text-gray-800">Verdura de la Huerta</h3>
-                    <p class="text-gray-500 text-sm mt-2 text-left">Selección de borraja, acelga y hortalizas locales.</p>
-                </div>
-            </div>
-            <div class="category-card bg-white rounded-xl shadow hover:shadow-lg transition-all overflow-hidden border border-gray-100">
-                <img src="https://images.unsplash.com/photo-1550989460-0adf9ea622e2?auto=format&fit=crop&q=80&w=600" alt="Exóticos" class="w-full h-48 object-cover">
-                <div class="p-5">
-                    <h3 class="font-bold text-lg text-gray-800">Fruta Exótica</h3>
-                    <p class="text-gray-500 text-sm mt-2 text-left">Aguacates, mangos y piñas en su punto óptimo.</p>
-                </div>
-            </div>
-            <div class="category-card bg-white rounded-xl shadow hover:shadow-lg transition-all overflow-hidden border border-gray-100">
-                <img src="https://images.unsplash.com/photo-1515942400420-2b98fed1f515?auto=format&fit=crop&q=80&w=600" alt="Legumbres" class="w-full h-48 object-cover">
-                <div class="p-5">
-                    <h3 class="font-bold text-lg text-gray-800">Legumbres y Varios</h3>
-                    <p class="text-gray-500 text-sm mt-2 text-left">Productos de despensa con sello de calidad.</p>
+                <div class="border-2 border-gray-100 p-4 rounded-xl text-center shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1515942400420-2b98fed1f515?auto=format&fit=crop&q=80&w=300" class="w-full h-40 object-cover rounded mb-4" alt="Legumbres">
+                    <h3 class="font-black text-xl">LEGUMBRES</h3>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Sección de Contacto con Mapa RE-CORREGIDO -->
-    <section id="contacto" class="py-20 bg-white">
-        <div class="container mx-auto px-6">
-            <div class="flex flex-col lg:flex-row gap-12 items-start">
+    <!-- SECCIÓN CONTACTO: ENFOCADA EN LEGIBILIDAD EXTREMA -->
+    <section id="contacto" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row gap-12">
                 
-                <!-- Info de Contacto -->
-                <div class="w-full lg:w-2/5">
-                    <h2 class="text-3xl font-bold text-green-800 mb-6 uppercase tracking-tight">Contacto y Ubicación</h2>
-                    <p class="text-gray-600 mb-8 leading-relaxed">Estamos ubicados en el **Mercado Almozara**, un punto de encuentro tradicional en Zaragoza donde seleccionamos para ti el mejor género cada mañana.</p>
+                <!-- Columna de datos (Texto MUY grande) -->
+                <div class="lg:w-1/2 space-y-8">
+                    <h2 class="text-5xl font-black text-gray-900 mb-8">DÓNDE ESTAMOS</h2>
                     
-                    <div class="space-y-4">
-                        <div class="flex items-start p-5 bg-white rounded-xl border border-gray-200 shadow-sm">
-                            <i class="fas fa-map-marker-alt text-green-600 text-xl mr-4 mt-1"></i>
-                            <div>
-                                <p class="text-xs text-gray-400 font-bold uppercase tracking-widest mb-1">Dirección</p>
-                                <p class="text-gray-800 font-semibold">C. de Juan Bautista del Mazo, 2, 50003 Zaragoza</p>
-                                <p class="text-gray-500 text-sm">Mercado Puerta de Sancho - Puesto 2</p>
-                            </div>
-                        </div>
-                        <div class="flex items-start p-5 bg-white rounded-xl border border-gray-200 shadow-sm">
-                            <i class="fas fa-phone-alt text-green-600 text-xl mr-4 mt-1"></i>
-                            <div>
-                                <p class="text-xs text-gray-400 font-bold uppercase tracking-widest mb-1">Pedidos Telefónicos</p>
-                                <a href="tel:608656917" class="text-green-700 font-bold text-xl hover:underline">608 65 69 17</a>
-                            </div>
-                        </div>
-                        <div class="flex items-start p-5 bg-white rounded-xl border border-gray-200 shadow-sm">
-                            <i class="fas fa-clock text-green-600 text-xl mr-4 mt-1"></i>
-                            <div>
-                                <p class="text-xs text-gray-400 font-bold uppercase tracking-widest mb-1">Horario Comercial</p>
-                                <p class="text-gray-800 font-semibold">Lunes a Sábado</p>
-                                <p class="text-gray-500 text-sm">08:30 a 22:00</p>
-                            </div>
-                        </div>
+                    <div class="bg-white p-8 rounded-2xl shadow-xl border-l-8 border-green-600">
+                        <p class="text-sm font-black text-green-600 uppercase mb-2">Dirección Exacta:</p>
+                        <p class="text-3xl font-black leading-tight text-gray-900">Calle Juan Bautista del Mazo, 2</p>
+                        <p class="text-2xl font-bold text-gray-600">50003 Zaragoza</p>
+                        <p class="mt-4 text-xl bg-yellow-100 inline-block px-4 py-1 font-black rounded">MERCADO ALMOZARA - PUESTO 2</p>
                     </div>
 
-                    <a href="https://maps.app.goo.gl/uXvP9w6uY6xR7N5W8" target="_blank" class="mt-8 flex items-center justify-center w-full bg-green-700 text-white py-4 rounded-xl font-bold hover:bg-green-800 transition shadow-lg">
-                        <i class="fas fa-directions mr-2"></i> Abrir en Google Maps
+                    <div class="bg-white p-8 rounded-2xl shadow-xl border-l-8 border-green-600">
+                        <p class="text-sm font-black text-green-600 uppercase mb-2">Teléfono de Pedidos:</p>
+                        <a href="tel:608656917" class="text-5xl font-black text-gray-900 hover:text-green-600 transition tracking-tighter">608 656 917</a>
+                    </div>
+
+                    <div class="bg-gray-900 text-white p-8 rounded-2xl shadow-xl">
+                        <p class="text-sm font-black text-green-400 uppercase mb-2">Horario de Atención:</p>
+                        <p class="text-3xl font-black italic">Lunes a Sábado</p>
+                        <p class="text-4xl font-black text-green-500">08:30 a 22:00</p>
+                    </div>
+
+                    <a href="https://maps.app.goo.gl/uXvP9w6uY6xR7N5W8" target="_blank" class="block w-full text-center bg-blue-700 text-white py-6 rounded-2xl font-black text-2xl shadow-2xl hover:bg-blue-800 uppercase">
+                        <i class="fas fa-map-marked-alt mr-3"></i> Abrir en Google Maps
                     </a>
                 </div>
 
-                <!-- Mapa con URL Verificada de Dirección Directa -->
-                <div class="w-full lg:w-3/5">
-                    <div class="map-card">
-                        <!-- Usamos la búsqueda directa por dirección para evitar errores de parámetros internos -->
+                <!-- Columna del Mapa (Ajustado para legibilidad máxima) -->
+                <div class="lg:w-1/2">
+                    <div class="map-container">
+                        <!-- Mapa con zoom forzado (z=18) y marcador centralizado -->
                         <iframe 
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m13!1m1!1zNDHCsDM5JzM0LjgiTiAwwrA1Myc0Ny43Ilc!2zNDEuNjU5NjY2NywgLTAuODk2NTgzMw!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd5914fa61280387%3A0x518f8e1329c4883d!2sMercado%20de%20la%20Almozara!5e0!3m2!1ses!2ses!4v1711380000000!5m2!1ses!2ses" 
-                            width="100%" 
-                            height="500" 
-                            style="border:0;" 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1490.7180492822453!2d-0.8976451000000001!3d41.6596328!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd5914fa61280387%3A0x518f8e1329c4883d!2sMercado%20de%20la%20Almozara!5e0!3m2!1ses!2ses!4v1711382400000!5m2!1ses!2ses" 
                             allowfullscreen="" 
-                            loading="lazy" 
-                            referrerpolicy="no-referrer-when-downgrade"
-                            title="Ubicación Mercado Almozara">
+                            loading="lazy">
                         </iframe>
                     </div>
+                    <p class="text-center mt-4 font-bold text-gray-500 italic">Si el mapa no carga, pulsa el botón azul de la izquierda.</p>
                 </div>
 
             </div>
@@ -218,80 +161,49 @@
 
     <!-- Footer -->
     <footer class="bg-gray-900 text-white py-12">
-        <div class="container mx-auto px-6 text-center md:text-left">
-            <div class="flex flex-col md:flex-row justify-between items-center border-b border-gray-800 pb-8 mb-8">
-                <div class="mb-6 md:mb-0">
-                    <h3 class="text-xl font-bold text-green-500">FRUTAS Y VERDURAS ZARAGOZA</h3>
-                    <p class="text-gray-400 text-sm mt-1">Calidad garantizada del campo a su hogar.</p>
-                </div>
-                <div class="flex space-x-6 text-2xl">
-                    <a href="#" class="hover:text-green-500 transition"><i class="fab fa-facebook"></i></a>
-                    <a href="#" class="hover:text-green-500 transition"><i class="fab fa-instagram"></i></a>
-                    <a href="tel:608656917" class="hover:text-green-500 transition"><i class="fas fa-phone-square"></i></a>
-                </div>
+        <div class="container mx-auto px-4 text-center">
+            <h3 class="text-xl font-black text-green-500 mb-6 uppercase">Frutas y Verduras Zaragoza</h3>
+            <div class="flex justify-center space-x-8 mb-8">
+                <button onclick="toggleModal('aviso-legal')" class="font-bold hover:text-green-500">AVISO LEGAL</button>
+                <button onclick="toggleModal('privacidad')" class="font-bold hover:text-green-500">PRIVACIDAD</button>
+                <button onclick="toggleModal('cookies')" class="font-bold hover:text-green-500">COOKIES</button>
             </div>
-            
-            <div class="flex flex-wrap justify-between text-xs text-gray-500 uppercase tracking-widest font-semibold">
-                <p>&copy; 2024 Frutas y Verduras Zaragoza.</p>
-                <div class="flex space-x-6 mt-4 md:mt-0">
-                    <button onclick="toggleModal('aviso-legal')" class="hover:text-white">Aviso Legal</button>
-                    <button onclick="toggleModal('privacidad')" class="hover:text-white">Privacidad</button>
-                    <button onclick="toggleModal('cookies')" class="hover:text-white">Cookies</button>
-                </div>
-            </div>
+            <p class="text-gray-500 font-bold">&copy; 2024 Calidad y Frescura en Zaragoza</p>
         </div>
     </footer>
 
     <!-- Modales Legales -->
     <div id="aviso-legal" class="legal-modal">
-        <div class="bg-white max-w-2xl mx-auto mt-20 p-8 rounded-2xl shadow-2xl relative">
-            <button onclick="toggleModal('aviso-legal')" class="absolute top-4 right-6 text-2xl text-gray-400 hover:text-black">&times;</button>
-            <h2 class="text-2xl font-bold mb-4 text-green-800 border-b pb-2">Aviso Legal</h2>
-            <div class="text-gray-600 text-sm space-y-3 leading-relaxed">
-                <p><strong>Titular:</strong> Frutas y Verduras Zaragoza</p>
-                <p><strong>Ubicación:</strong> Mercado Almozara, Zaragoza</p>
-                <p>Este sitio web cumple una función informativa sobre el establecimiento físico.</p>
-            </div>
+        <div class="bg-white max-w-xl mx-auto mt-20 p-10 rounded-lg text-gray-900">
+            <h2 class="text-2xl font-black mb-4">Aviso Legal</h2>
+            <p class="mb-6">Titular: Frutas y Verduras Zaragoza. Ubicación: Mercado Almozara, Puesto 2.</p>
+            <button onclick="toggleModal('aviso-legal')" class="bg-black text-white px-6 py-2 font-black rounded">CERRAR</button>
         </div>
     </div>
-
     <div id="privacidad" class="legal-modal">
-        <div class="bg-white max-w-2xl mx-auto mt-20 p-8 rounded-2xl shadow-2xl relative">
-            <button onclick="toggleModal('privacidad')" class="absolute top-4 right-6 text-2xl text-gray-400 hover:text-black">&times;</button>
-            <h2 class="text-2xl font-bold mb-4 text-green-800 border-b pb-2">Privacidad</h2>
-            <div class="text-gray-600 text-sm space-y-3">
-                <p>Sus datos personales facilitados por teléfono se utilizan únicamente para la gestión de sus pedidos.</p>
-            </div>
+        <div class="bg-white max-w-xl mx-auto mt-20 p-10 rounded-lg text-gray-900">
+            <h2 class="text-2xl font-black mb-4">Privacidad</h2>
+            <p class="mb-6">Tus datos solo se usan para gestionar los pedidos telefónicos.</p>
+            <button onclick="toggleModal('privacidad')" class="bg-black text-white px-6 py-2 font-black rounded">CERRAR</button>
         </div>
     </div>
-
     <div id="cookies" class="legal-modal">
-        <div class="bg-white max-w-2xl mx-auto mt-20 p-8 rounded-2xl shadow-2xl relative">
-            <button onclick="toggleModal('cookies')" class="absolute top-4 right-6 text-2xl text-gray-400 hover:text-black">&times;</button>
-            <h2 class="text-2xl font-bold mb-4 text-green-800 border-b pb-2">Cookies</h2>
-            <div class="text-gray-600 text-sm space-y-3">
-                <p>Utilizamos cookies de terceros para el funcionamiento del mapa interactivo de Google.</p>
-            </div>
+        <div class="bg-white max-w-xl mx-auto mt-20 p-10 rounded-lg text-gray-900">
+            <h2 class="text-2xl font-black mb-4">Cookies</h2>
+            <p class="mb-6">Usamos cookies técnicas para que el mapa de Google funcione correctamente.</p>
+            <button onclick="toggleModal('cookies')" class="bg-black text-white px-6 py-2 font-black rounded">CERRAR</button>
         </div>
     </div>
 
-    <!-- WhatsApp Button -->
-    <a href="https://wa.me/34608656917" target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-xl hover:bg-green-600 transition-transform hover:scale-110 z-40">
-        <i class="fab fa-whatsapp text-3xl"></i>
+    <!-- WhatsApp -->
+    <a href="https://wa.me/34608656917" class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-2xl z-50">
+        <i class="fab fa-whatsapp text-4xl"></i>
     </a>
 
     <script>
         function toggleModal(id) {
-            const modal = document.getElementById(id);
-            modal.classList.toggle('active-modal');
-            document.body.style.overflow = modal.classList.contains('active-modal') ? 'hidden' : 'auto';
-        }
-
-        window.onclick = function(event) {
-            if (event.target.className === 'legal-modal active-modal') {
-                event.target.classList.remove('active-modal');
-                document.body.style.overflow = 'auto';
-            }
+            const m = document.getElementById(id);
+            m.classList.toggle('active-modal');
         }
     </script>
 </body>
